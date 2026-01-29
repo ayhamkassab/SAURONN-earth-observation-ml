@@ -1,0 +1,17 @@
+torch>=2.1
+torchvision
+torch-geometric
+tensorflow>=2.15
+jax
+jaxlib
+numpy
+scipy
+xarray
+netCDF4
+h5py
+pandas
+scikit-learn
+einops
+matplotlib
+tqdm
+pyyaml
